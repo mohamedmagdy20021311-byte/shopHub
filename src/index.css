@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+
+
+@theme{
+    --color-body: var(--body);
+    --color-header : var(--header);
+    --color-text:var(--text);
+    --color-cart : var(--cart);
+    --color-button : var(--button);
+    --color-button-text:var(--button-text);
+    --color-checked-button : var(--checked-button);
+    --color-checked-button-text:var(--checked-button-text);
+    --color-card:var(--card);
+    --color-card-text:var(--card-text);
+    --color-icon:var(--icon);
+    --color-reverse:var(--reverse-mood);
+}
+
+@layer base{
+    :root{
+        --body:#e8eef4df;
+        --header : #ffffff;
+        --icon:#4f46e5;
+        --text:#ffffff;
+        --cart:#ffffff;
+        --button:#ffffff;
+        --button-text:#4f46e5;
+        --checked-button:#4f46e5;
+        --checked-button-text:#ffffff;
+        --card:#ffffff;
+        --card-text:#111827;
+        --reverse-mood:#111827;
+
+    }
+    .dark{
+        --body:#111827;
+        --header : #1f2937;
+        --text:#ffffff;
+        --icon:#4f46e5;
+        --cart:#1f2937;
+        --button:#ffffff;
+        --button-text:#4f46e5;
+        --checked-button:#4f46e5;
+        --checked-button-text:#ffffff;
+        --card:#ffffff;
+        --card-text:#111827;
+        --reverse-mood:#ffffff;
+
+    }
+} 
+
+
+@layer components {
+  .gradient {
+    @apply bg-linear-to-r from-indigo-600 to-purple-600;
+  }
+}
+
+
+body{
+    background-color: var(--body);
+}
+
+.no-scroll::-webkit-scrollbar{
+    display: none;
+}

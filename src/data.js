@@ -1,0 +1,63 @@
+export const products = [
+    {
+        id:1,
+        favorite:false,
+        Category:"electronics",
+        productName:"wireless headphone",
+        price:"100$",
+        numberOfStars:3,
+        src:"/src/assets/hp.webp",
+        star:"/src/assets/star_icon.svg"
+    },
+    {
+        id:2,
+        favorite:false,
+        Category:"electronics",
+        productName:"iphone 16",
+        price:"1000$",
+        numberOfStars:4,
+        src:"/src/assets/iphone16.webp",
+        star:"/src/assets/star_icon.svg"
+
+    },
+    {
+        id:3,
+        favorite:false,
+        Category:"electronics",
+        productName:"smart wacth",
+        price:"500$",
+        numberOfStars:5,
+        src:"/src/assets/smartwatch.webp",
+        star:"/src/assets/star_icon.svg"
+    },
+    {
+        id:4,
+        favorite:false,
+        Category:"fashion",
+        productName:"shirt",
+        price:"200$",
+        numberOfStars:5,
+        src:"/src/assets/shirt.webp",
+        star:"/src/assets/star_icon.svg"
+    },
+    {
+        id:5,
+        favorite:false,
+        Category:"fashion",
+        productName:"pant",
+        price:"300$",
+        numberOfStars:4,
+        src:"/src/assets/pant.webp",
+        star:"/src/assets/star_icon.svg"
+    },
+    {
+        id:6,
+        favorite:false,
+        Category:"fashion",
+        productName:"shoes",
+        price:"250$",
+        numberOfStars:4,
+        src:"/src/assets/shoes.webp",
+        star:"/src/assets/star_icon.svg"
+    },
+]
