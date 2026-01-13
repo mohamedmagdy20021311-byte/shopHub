@@ -1,16 +1,23 @@
-# React + Vite
+# 🛒 ShopHub - E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+تطبيق متجر إلكتروني متكامل مبني باستخدام **React.js**، يوفر تجربة مستخدم سلسة لتصفح المنتجات وإدارة السلة والمفضلات.
 
-Currently, two official plugins are available:
+## 🚀 المميزات الرئيسية (Key Features)
+* **تصفية المنتجات (Product Filtering):** إمكانية تصفح المنتجات حسب الفئة (Electronics, Fashion) أو عرض الكل.
+* **نظام المفضلات (Favorites System):** إضافة المنتجات لقائمة المفضلات بضغطة زر مع تغيير الأيقونة ديناميكياً.
+* **سلة المشتريات (Shopping Cart):** إضافة المنتجات للسلة وحذفها بسهولة.
+* **حفظ البيانات (Persistent Data):** استخدام `localStorage` لضمان بقاء المنتجات في السلة حتى بعد إغلاق المتصفح.
+* **نظام المسارات (Routing):** تصفح سريع بين الصفحات (Home, Favorites, Cart) بدون إعادة تحميل الصفحة.
+* **واجهة مستخدم عصرية:** تصميم متجاوب (Responsive) باستخدام **Tailwind CSS**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ الأدوات والتقنيات (Tech Stack)
+* **Framework:** React.js (Vite)
+* **State Management:** Context API (Hooks)
+* **Styling:** Tailwind CSS
+* **Icons:** Material UI Icons
+* **Navigation:** React Router Dom
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 كيفية التشغيل (Installation)
+1. قم بنسخ المشروع:
+   ```bash
+   git clone [https://github.com/mohamedmagdy20021311-byte/shopHub.git](https://github.com/mohamedmagdy20021311-byte/shopHub.git)
