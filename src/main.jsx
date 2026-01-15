@@ -7,7 +7,7 @@ import CartProductProvider from './context/CartProductContext.jsx'
 import ProductsProvider from './context/ProductsContext.jsx'
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+  // <StrictMode>
     <BrowserRouter>
       <ProductsProvider>
         <CartProductProvider>
@@ -16,5 +16,5 @@ createRoot(document.getElementById('root')).render(
       </ProductsProvider>
 
     </BrowserRouter>
-  </StrictMode>,
+  /* </StrictMode>, */
 )

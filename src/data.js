@@ -4,7 +4,7 @@ export const products = [
         favorite:false,
         Category:"electronics",
         productName:"wireless headphone",
-        price:"100$",
+        price:100,
         numberOfStars:3,
         src:"/src/assets/hp.webp",
         star:"/src/assets/star_icon.svg"
@@ -14,7 +14,7 @@ export const products = [
         favorite:false,
         Category:"electronics",
         productName:"iphone 16",
-        price:"1000$",
+        price:1000,
         numberOfStars:4,
         src:"/src/assets/iphone16.webp",
         star:"/src/assets/star_icon.svg"
@@ -25,7 +25,7 @@ export const products = [
         favorite:false,
         Category:"electronics",
         productName:"smart wacth",
-        price:"500$",
+        price:500,
         numberOfStars:5,
         src:"/src/assets/smartwatch.webp",
         star:"/src/assets/star_icon.svg"
@@ -35,7 +35,7 @@ export const products = [
         favorite:false,
         Category:"fashion",
         productName:"shirt",
-        price:"200$",
+        price:200,
         numberOfStars:5,
         src:"/src/assets/shirt.webp",
         star:"/src/assets/star_icon.svg"
@@ -45,7 +45,7 @@ export const products = [
         favorite:false,
         Category:"fashion",
         productName:"pant",
-        price:"300$",
+        price:300,
         numberOfStars:4,
         src:"/src/assets/pant.webp",
         star:"/src/assets/star_icon.svg"
@@ -55,7 +55,7 @@ export const products = [
         favorite:false,
         Category:"fashion",
         productName:"shoes",
-        price:"250$",
+        price:250,
         numberOfStars:4,
         src:"/src/assets/shoes.webp",
         star:"/src/assets/star_icon.svg"
